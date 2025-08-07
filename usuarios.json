@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "8e49",
+      "nombre": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "f859",
+      "nombre": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "a6a1",
+      "nombre": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "c3e2",
+      "nombre": "asd",
+      "email": "js@yopmail.com",
+      "password": "123456"
+    }
+  ]
+  
+}
+

@@ -1,0 +1,59 @@
+<div class="crear-curso-container">
+  <h2>Crear Curso</h2>
+
+  <form [formGroup]="cursoForm" (ngSubmit)="crearCurso()">
+    
+    <div class="form-group">
+      <label for="nombre">Nombre del curso:</label>
+      <input id="nombre" type="text" formControlName="nombre" />
+      <div class="error" *ngIf="nombre?.invalid && (nombre?.dirty || nombre?.touched)">
+        <small *ngIf="nombre?.errors?.['required']">El nombre es obligatorio.</small>
+        <small *ngIf="nombre?.errors?.['minlength']">Debe tener al menos 3 caracteres.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="descripcion">Descripción:</label>
+      <textarea id="descripcion" formControlName="descripcion"></textarea>
+      <div class="error" *ngIf="descripcion?.invalid && (descripcion?.dirty || descripcion?.touched)">
+        <small *ngIf="descripcion?.errors?.['required']">La descripción es obligatoria.</small>
+        <small *ngIf="descripcion?.errors?.['minlength']">Mínimo 10 caracteres.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="duracion">Duración (horas):</label>
+      <input id="duracion" type="number" formControlName="duracion" />
+      <div class="error" *ngIf="duracion?.invalid && (duracion?.dirty || duracion?.touched)">
+        <small *ngIf="duracion?.errors?.['required']">La duración es obligatoria.</small>
+        <small *ngIf="duracion?.errors?.['pattern']">Debe ser un número válido.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="nivel">Nivel:</label>
+      <input id="nivel" type="text" formControlName="nivel" />
+      <div class="error" *ngIf="nivel?.invalid && (nivel?.dirty || nivel?.touched)">
+        <small *ngIf="nivel?.errors?.['required']">El nivel es obligatorio.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="categoria">Categoría:</label>
+      <input id="categoria" type="text" formControlName="categoria" />
+      <div class="error" *ngIf="categoria?.invalid && (categoria?.dirty || categoria?.touched)">
+        <small *ngIf="categoria?.errors?.['required']">La categoría es obligatoria.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="fechaInicio">Fecha de inicio:</label>
+      <input id="fechaInicio" type="date" formControlName="fechaInicio" />
+      <div class="error" *ngIf="fechaInicio?.invalid && (fechaInicio?.dirty || fechaInicio?.touched)">
+        <small *ngIf="fechaInicio?.errors?.['required']">La fecha de inicio es obligatoria.</small>
+      </div>
+    </div>
+
+    <button type="submit" [disabled]="cursoForm.invalid">Crear Curso</button>
+  </form>
+</div>

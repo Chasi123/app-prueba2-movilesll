@@ -1,0 +1,22 @@
+{
+  "cursos": [
+    {
+      "id": 1,
+      "nombre": "Angular Básico",
+      "descripcion": "Curso básico para aprender Angular.",
+      "duracion": 40,
+      "nivel": "Principiante",
+      "categoria": "Frontend",
+      "fechaInicio": "2025-09-01"
+    },
+    {
+      "id": 2,
+      "nombre": "React Avanzado",
+      "descripcion": "Curso avanzado para React.",
+      "duracion": 35,
+      "nivel": "Avanzado",
+      "categoria": "Frontend",
+      "fechaInicio": "2025-10-15"
+    }
+  ]
+}

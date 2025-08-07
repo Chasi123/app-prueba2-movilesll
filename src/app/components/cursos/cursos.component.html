@@ -1,0 +1,9 @@
+<h2>Lista de Cursos</h2>
+
+<div *ngFor="let curso of cursos" class="curso-item">
+  <h3>{{ curso.nombre | uppercase }}</h3>
+  <p><strong>Descripción:</strong> {{ curso.descripcion }}</p>
+  <p><strong>Duración:</strong> {{ curso.duracion | horas }}</p>
+  <p><strong>Categoría:</strong> {{ curso.categoria }}</p>
+  <p><strong>Fecha Inicio:</strong> {{ curso.fechaInicio | date:'dd/MM/yyyy' }}</p>
+</div>
